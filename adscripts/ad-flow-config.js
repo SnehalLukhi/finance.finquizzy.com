@@ -1,5 +1,5 @@
 /* =============================================================================
- *  AD FLOW CONFIG  —  quiztonic.online
+ *  AD FLOW CONFIG  —  finquizzy.com
  *  ---------------------------------------------------------------------------
  *  Loader: disabled for every visitor and page.
  *  Footer links are excluded (no loader, no ads).
@@ -16,9 +16,9 @@
  *    click 2,3,5,6… : loader -> interstitial -> destination
  * ========================================================================== */
 window.SITE = window.SITE || {
-  host: 'quiztonic.online',
-  gamNetworkCode: '23390517171',
-  adDomain: 'quiztonic.online',
+  host: 'finquizzy.com',
+  gamNetworkCode: '23395801516',
+  adDomain: 'finquizzy.com',
   adsEnabled: true,
   adFlowEnabled: true,
 
